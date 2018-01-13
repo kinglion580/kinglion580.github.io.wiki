@@ -15,5 +15,4 @@
 
 ----
 ## 版本控制
-在其他电脑修改已经创建好的 hexo 项目
-[版本控制](https://github.com/kinglion580/kinglion580.github.io/wiki/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
+[在其他电脑修改已经创建好的 hexo 项目](https://github.com/kinglion580/kinglion580.github.io/wiki/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
